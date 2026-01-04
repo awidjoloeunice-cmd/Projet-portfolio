@@ -1,0 +1,10 @@
+.image {
+    float: right;
+    width: 300px;
+    height: 400px;
+    top: 850px;
+   
+}
+.picture {
+    background-image: url("image/image.png");
+}

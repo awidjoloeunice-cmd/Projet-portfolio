@@ -1,0 +1,51 @@
+.image1{
+    width: 1290px;
+    height: 900px;
+}
+
+.texte{
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    margin: 0%;
+    top: 200px;
+    text-align: center;
+    z-index: 1;
+    left: 450px;
+    font-size: xx-large;
+    color: white;
+}
+
+.adresse {
+    z-index: 1;
+    position: absolute;
+    top: 800px;
+    right: 500px;
+    font-size: larger;
+    color: white;
+}
+.email{
+    z-index: 1;
+    position: absolute;
+    top: 800px;
+    font-size: larger;
+    left: 90px;
+    color: white;
+}
+.numérodetéléphone{
+    z-index: 1;
+    position: absolute;
+    top: 800px;
+    right: 100px;
+    font-size: larger;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
